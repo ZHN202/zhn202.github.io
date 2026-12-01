@@ -1,6 +1,6 @@
-if (new URLSearchParams(window.location.search).get('lang') === 'en') {
-  document.documentElement.lang = 'en';
-  document.title = 'Haonan Zhou · Academic Homepage';
+if (new URLSearchParams(window.location.search).get('lang') === 'zh') {
+  document.documentElement.lang = 'zh-CN';
+  document.title = '周浩男 · 学术主页';
 
   const primaryName = document.querySelector('#primary-name');
   const secondaryName = document.querySelector('#secondary-name');
@@ -8,19 +8,19 @@ if (new URLSearchParams(window.location.search).get('lang') === 'en') {
     secondaryName.textContent,
     primaryName.textContent,
   ];
-  secondaryName.lang = 'zh-CN';
+  secondaryName.lang = 'en';
 
-  for (const element of document.querySelectorAll('[data-en]')) {
-    element.textContent = element.dataset.en;
+  for (const element of document.querySelectorAll('[data-zh]')) {
+    element.textContent = element.dataset.zh;
   }
-  for (const element of document.querySelectorAll('[data-en-label]')) {
-    element.setAttribute('aria-label', element.dataset.enLabel);
+  for (const element of document.querySelectorAll('[data-zh-label]')) {
+    element.setAttribute('aria-label', element.dataset.zhLabel);
   }
 
   const language = document.querySelector('.language');
-  language.href = '?lang=zh';
-  language.textContent = '中文';
-  language.lang = 'zh-CN';
-  language.hreflang = 'zh-CN';
-  language.setAttribute('aria-label', '查看中文版');
+  language.href = '?lang=en';
+  language.textContent = 'English';
+  language.lang = 'en';
+  language.hreflang = 'en';
+  language.setAttribute('aria-label', 'Read in English');
 }

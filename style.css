@@ -126,38 +126,42 @@ h2::after {
 
 section > p { font-size: 1.1rem; }
 
-.disclosure { margin-top: 1.18rem; }
+.more { margin-top: 0.45rem; }
 
-.disclosure + .disclosure { margin-top: 0.55rem; }
-
-.disclosure > summary {
+.more > summary {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
-  padding-block: 0.3rem;
+  gap: 0.45rem;
+  width: fit-content;
+  min-height: 2rem;
+  padding-block: 0.25rem;
+  color: var(--blue);
+  font: 550 0.94rem / 1.4 var(--sans);
   list-style: none;
   cursor: pointer;
 }
 
-.disclosure > summary::-webkit-details-marker { display: none; }
+.more > summary::-webkit-details-marker { display: none; }
 
-.disclosure > summary:focus-visible {
+.more > summary:hover { text-decoration: underline; text-underline-offset: 0.16em; }
+
+.more > summary:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
 
-.disclosure h2 { flex: 1; margin: 0; }
-
-.disclosure > summary::after {
-  flex: 0 0 0.75rem;
-  height: 0.75rem;
+.more > summary::before {
+  flex: 0 0 0.65rem;
+  height: 0.65rem;
   background:
     linear-gradient(var(--blue), var(--blue)) center / 100% 1px no-repeat,
     linear-gradient(var(--blue), var(--blue)) center / 1px 100% no-repeat;
   content: "";
 }
 
-.disclosure[open] > summary::after { background-size: 100% 1px, 0 0; }
+.more[open] > summary::before { background-size: 100% 1px, 0 0; }
+
+.more[open] .more-label, .more:not([open]) .less-label { display: none; }
 
 .news-list {
   display: grid;
@@ -214,8 +218,7 @@ h3 {
 
 @media print {
   .cv { width: 100%; padding: 0; }
-  .language { display: none; }
-  .disclosure > summary::after { display: none; }
+  .language, .more > summary { display: none; }
   h2 { break-after: avoid; }
   .papers > li { break-inside: avoid; }
 }

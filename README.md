@@ -2,8 +2,8 @@
 
 周浩男的中英双语学术主页，采用单栏学术简历版式，直接由 GitHub Pages 托管。
 
-- [中文主页](https://zhn202.github.io/)
-- [English homepage](https://zhn202.github.io/?lang=en)
+- [English homepage](https://zhn202.github.io/)
+- [中文主页](https://zhn202.github.io/?lang=zh)
 
 ## 本地预览
 
@@ -13,13 +13,13 @@
 python3 -m http.server 8000
 ```
 
-打开 [本地预览](http://localhost:8000/) 或 [英文版](http://localhost:8000/?lang=en)。
+打开 [本地预览](http://localhost:8000/) 或 [中文版](http://localhost:8000/?lang=zh)。
 
 ## 修改内容
 
-- 在 `index.html` 修改教育、研究方向、学术动态和论文。中文界面文字使用元素正文，英文译文使用 `data-en` 属性，论文题名和作者保留原文。
-- 新论文或动态可在对应列表中添加一个列表项。学术动态与论文默认折叠，点击标题即可展开。
-- `style.css` 控制网页与打印排版，`site.js` 根据网址的 `lang` 参数显示英文。
+- 在 `index.html` 修改教育、研究方向、学术动态和论文。英文界面文字使用元素正文，中文译文使用 `data-zh` 属性，论文题名和作者保留原文。
+- 首屏显示最近两条动态和前三篇论文，其余条目放在对应的 `details` 中。若调整首屏论文数量，把折叠列表的 `start` 更新为首屏论文数量加一，以延续编号。
+- `style.css` 控制网页与打印排版，`site.js` 在网址带 `?lang=zh` 时显示中文。
 
 ## GitHub Pages
 
