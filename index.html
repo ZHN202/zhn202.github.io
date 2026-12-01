@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haonan Zhou · Academic Homepage</title>
+  <meta name="description" content="Haonan Zhou (周浩男), a master's student at Zhejiang University. Research on interactive 3D scene reconstruction, Gaussian splatting, and relighting.">
+  <meta name="theme-color" content="#f8faf9">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Haonan Zhou · Academic Homepage">
+  <meta property="og:description" content="Interactive 3D scene reconstruction and generation at Zhejiang University.">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-zh="跳到主要内容">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#about">
+        <span class="monogram" aria-hidden="true">HZ</span>
+        <span data-zh="周浩男">Haonan Zhou</span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation" data-label-zh="主导航">
+        <a href="#about" data-zh="简介">About</a>
+        <a href="#publications" data-zh="论文">Publications</a>
+        <a href="#contact" data-zh="联系">Contact</a>
+      </nav>
+      <button class="language" type="button" aria-label="切换至中文" lang="zh-CN" hidden>中文</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" id="about" aria-labelledby="profile-name">
+      <div class="hero-copy">
+        <div class="affiliation">
+          <img class="portrait" src="assets/portrait.webp" width="76" height="76" alt="Haonan Zhou" data-alt-zh="周浩男">
+          <div>
+            <p class="degree" data-zh="硕士研究生">Master’s student</p>
+            <p class="institution">
+              <a href="https://cvnext.github.io/">CVNext Lab</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://www.zju.edu.cn/english/" data-zh="浙江大学">Zhejiang University</a>
+            </p>
+          </div>
+        </div>
+        <h1 id="profile-name"><span data-zh="周浩男">Haonan Zhou</span></h1>
+        <p class="alternate-name" lang="zh-CN">周浩男</p>
+        <p class="bio" data-zh="我在浙江大学 CVNext Lab 研究三维场景重建与生成，重点关注如何用高斯表示构建可编辑场景，以支持物体级交互和重光照。">I work on 3D scene reconstruction and generation, with a focus on editable Gaussian representations for object-level interaction and relighting.</p>
+        <div class="actions">
+          <a class="button primary" href="#publications" data-zh="查看论文">View publications</a>
+          <a class="button secondary" href="https://github.com/ZHN202">GitHub</a>
+          <a class="button secondary" href="mailto:haonan1.25@intl.zju.edu.cn" data-zh="邮件">Email</a>
+        </div>
+      </div>
+
+      <figure class="feature">
+        <a class="feature-image" href="https://arxiv.org/abs/2608.29269" aria-label="Read the LightFuse paper" data-label-zh="阅读 LightFuse 论文">
+          <img src="assets/lightfuse-hero.webp" width="1120" height="700" fetchpriority="high" alt="LightFuse renders an indoor scene under different layouts and lighting conditions" data-alt-zh="LightFuse 在不同物体布局和光照条件下渲染室内场景">
+        </a>
+        <figcaption>
+          <span data-zh="代表作">Featured research</span>
+          <a href="https://zhn202.github.io/LightFuse/">LightFuse</a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="publications shell" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading">
+        <h2 id="publications-title" data-zh="代表论文">Selected publications</h2>
+        <div class="filters" role="group" aria-label="Filter publications" data-label-zh="筛选论文" hidden>
+          <button type="button" data-filter="all" aria-pressed="true" data-zh="全部">All</button>
+          <button type="button" data-filter="published" aria-pressed="false" data-zh="已发表">Published</button>
+          <button type="button" data-filter="preprint" aria-pressed="false" data-zh="预印本">Preprints</button>
+        </div>
+      </div>
+      <p id="filter-status" class="visually-hidden" role="status"></p>
+
+      <div class="paper-list">
+        <article class="paper" data-status="preprint">
+          <div class="paper-image"><img src="assets/lightfuse.webp" width="640" height="360" alt="" loading="lazy"></div>
+          <div class="paper-content">
+            <p class="venue" data-zh="arXiv 预印本 · 2026">arXiv preprint · 2026</p>
+            <h3>LightFuse: Relightable Interactive Gaussian Scene Reconstruction via Multi-Scan Fusion and 2D Gaussian Ray Tracing</h3>
+            <p class="authors"><strong>Haonan Zhou</strong>, Gaoxiang Linghu, Youlin Jia, Chuanyu Cheng, Hongyu Cui, Kewei Wei, Bruce X. B. Yu, Gaoang Wang</p>
+            <p class="summary" data-zh="融合不同物体布局的扫描，重建可编辑场景，并在新布局下重新计算光照。">Fuses scans across object layouts to build an editable scene and render it under new lighting.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2608.29269" aria-label="LightFuse paper" data-label-zh="LightFuse 论文" data-zh="论文">Paper</a>
+              <a href="https://zhn202.github.io/LightFuse/" aria-label="LightFuse project" data-label-zh="LightFuse 项目页" data-zh="项目页">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper" data-status="published">
+          <div class="paper-image"><img src="assets/manisplat.webp" width="640" height="360" alt="" loading="lazy"></div>
+          <div class="paper-content">
+            <p class="venue conference">IJCAI 2026</p>
+            <h3>ManiSplat: Manipulation Trajectory Synthesis from Monocular Video via Decoupled 3D Gaussian Splatting</h3>
+            <p class="authors">Wenhao Hu, <strong>Haonan Zhou</strong>, Liu Liu, Yun Du, Xinjie Wang, Ziang Li, Zhizhong Su, Gaoang Wang</p>
+            <p class="summary" data-zh="从单目机器人视频中重建可独立控制的机器人、物体和背景，用于生成新的操作轨迹。">Reconstructs separately controllable robot, object, and background models from monocular video to synthesize new manipulation trajectories.</p>
+            <div class="paper-links">
+              <a href="https://www.ijcai.org/proceedings/2026/133" aria-label="ManiSplat paper" data-label-zh="ManiSplat 论文" data-zh="论文">Paper</a>
+              <a href="https://whhu7.github.io/ManiSplat/" aria-label="ManiSplat project" data-label-zh="ManiSplat 项目页" data-zh="项目页">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper" data-status="published">
+          <div class="paper-image"><img src="assets/igfuse.webp" width="640" height="360" alt="" loading="lazy"></div>
+          <div class="paper-content">
+            <p class="venue conference" data-zh="AAAI 2026 · 口头报告">AAAI 2026 · Oral</p>
+            <h3>IGFuse: Interactive 3D Gaussian Scene Reconstruction via Multi-Scans Fusion</h3>
+            <p class="authors">Wenhao Hu, Zesheng Li, <strong>Haonan Zhou</strong>, Liu Liu, Xuexiang Wen, Zhizhong Su, Xi Li, Gaoang Wang</p>
+            <p class="summary" data-zh="融合不同物体布局下的多次扫描，补全被遮挡区域，支持场景中的物体级交互。">Combines scans of rearranged objects to recover occluded geometry and enable object-level manipulation.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2508.13153" aria-label="IGFuse paper" data-label-zh="IGFuse 论文" data-zh="论文">Paper</a>
+              <a href="https://whhu7.github.io/IGFuse/" aria-label="IGFuse project" data-label-zh="IGFuse 项目页" data-zh="项目页">Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper" data-status="preprint">
+          <div class="paper-image"><img src="assets/hand3r.webp" width="640" height="360" alt="" loading="lazy"></div>
+          <div class="paper-content">
+            <p class="venue" data-zh="arXiv 预印本 · 2026">arXiv preprint · 2026</p>
+            <h3>Hand3R: Online 4D Hand-Scene Reconstruction in the Wild</h3>
+            <p class="authors">Wendi Hu, <strong>Haonan Zhou</strong>, Wenhao Hu, Gaoang Wang</p>
+            <p class="summary" data-zh="从单目视频流中联合重建动态手部与具有真实尺度的稠密场景几何。">Jointly reconstructs moving hands and dense, metric-scale scene geometry from a monocular video stream.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2602.03200" aria-label="Hand3R paper" data-label-zh="Hand3R 论文" data-zh="论文">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="paper" data-status="preprint">
+          <div class="paper-image"><img src="assets/recurgs.webp" width="640" height="360" alt="" loading="lazy"></div>
+          <div class="paper-content">
+            <p class="venue" data-zh="arXiv 预印本 · 2025">arXiv preprint · 2025</p>
+            <h3>RecurGS: Interactive Scene Modeling via Discrete-State Recurrent Gaussian Fusion</h3>
+            <p class="authors">Wenhao Hu, <strong>Haonan Zhou</strong>, Zesheng Li, Liu Liu, Jiacheng Dong, Zhizhong Su, Gaoang Wang</p>
+            <p class="summary" data-zh="随着新场景状态陆续被观测，增量更新单个高斯表示，使其持续支持交互。">Incrementally updates a single interactive Gaussian representation as new scene states are observed.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/abs/2512.18386" aria-label="RecurGS paper" data-label-zh="RecurGS 论文" data-zh="论文">Paper</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="shell footer-inner">
+      <div>
+        <h2 data-zh="联系">Contact</h2>
+        <a class="email" href="mailto:haonan1.25@intl.zju.edu.cn">haonan1.25@intl.zju.edu.cn</a>
+      </div>
+      <nav class="footer-links" aria-label="Profile links" data-label-zh="个人资料链接">
+        <a href="https://cvnext.github.io/">CVNext Lab</a>
+        <a href="https://github.com/ZHN202">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
