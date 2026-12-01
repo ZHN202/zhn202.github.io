@@ -76,7 +76,23 @@ h1 {
   font-weight: 450;
 }
 
-.affiliation { font-size: 1.17rem; }
+.affiliation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 1.2rem;
+  margin-block: 0.48rem;
+  font-size: 1.17rem;
+}
+
+.affiliation a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: inherit;
+}
+
+.affiliation img, .project-name img { object-fit: contain; }
 
 .links {
   display: flex;
@@ -202,6 +218,15 @@ h3 {
   font-size: 1.095rem;
   font-weight: 700;
   line-height: 1.34;
+}
+
+.project-name { white-space: nowrap; }
+
+.project-name img {
+  width: 1.35em;
+  height: 1.35em;
+  margin-inline-end: 0.3em;
+  vertical-align: -0.29em;
 }
 
 .authors { font-size: 0.97rem; line-height: 1.38; }

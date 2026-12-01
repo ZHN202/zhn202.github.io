@@ -16,6 +16,9 @@ if (new URLSearchParams(window.location.search).get('lang') === 'zh') {
   for (const element of document.querySelectorAll('[data-zh-label]')) {
     element.setAttribute('aria-label', element.dataset.zhLabel);
   }
+  for (const link of document.querySelectorAll('a[data-zh-href]')) {
+    link.href = link.dataset.zhHref;
+  }
 
   const language = document.querySelector('.language');
   language.href = '?lang=en';

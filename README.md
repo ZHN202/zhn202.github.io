@@ -28,3 +28,10 @@ python3 -m http.server 8000
 ## 字体
 
 正文使用未修改的 [Latin Modern Roman 字体](https://ctan.org/tex-archive/fonts/lm)，遵循仓库所附的 [GUST Font License](assets/GUST-FONT-LICENSE.txt)。中文使用系统宋体或可用的衬线字体。
+
+## 标志来源
+
+`assets/marks/` 中的校徽和实验室标志分别取自[浙江大学校标页](https://www.zju.edu.cn/514/listm.htm)和 [CVNext Lab](https://cvnext.github.io/)。论文图标使用作者在项目页中使用的原图，PNG 已缩小以适应行内显示。
+
+- [ManiSplat](https://whhu7.github.io/ManiSplat/static/images/logo.png)、[IGFuse](https://whhu7.github.io/IGFuse/static/images/logo.png)、[LightFuse](https://zhn202.github.io/LightFuse/static/images/logo.png)、[RecurGS](https://whhu7.github.io/RecurGS/static/images/logo.png)
+- [Go Far, Look Less](https://roamgs.github.io/figures/roam-orbit.svg)、[GaussLearner](https://gaoxiang-linghu.github.io/GaussLearner/assets/favicon.svg)
