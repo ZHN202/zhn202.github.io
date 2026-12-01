@@ -1,6 +1,9 @@
-# Haonan Zhou · 学术主页
+# 周浩男 · 学术主页
 
-周浩男的中英双语学术主页，使用 HTML、CSS 和 JavaScript，直接由 GitHub Pages 托管。
+周浩男的中英双语学术主页，采用单栏学术简历版式，直接由 GitHub Pages 托管。
+
+- [中文主页](https://zhn202.github.io/)
+- [English homepage](https://zhn202.github.io/?lang=en)
 
 ## 本地预览
 
@@ -10,24 +13,18 @@
 python3 -m http.server 8000
 ```
 
-打开 [本地预览](http://localhost:8000/) 或 [中文版](http://localhost:8000/?lang=zh)。
+打开 [本地预览](http://localhost:8000/) 或 [英文版](http://localhost:8000/?lang=en)。
 
 ## 修改内容
 
-- `index.html` 包含个人简介、论文、链接和联系方式。中英文界面文字维护在对应元素的文本及 `data-zh` 属性中，英文论文题名保留原文。
-- 新论文可复制一个 `article.paper`。将 `data-status` 设为 `published` 或 `preprint`，并在 `assets/` 放入配图。
-- `style.css` 控制布局和颜色，`site.js` 负责语言切换和论文筛选。
+- 在 `index.html` 修改教育、研究方向和论文。中文界面文字使用元素正文，英文译文使用 `data-en` 属性，论文题名和作者保留原文。
+- 新论文可在相应章节复制一个列表项。已发表论文数量变化时，将预印本列表的 `start` 更新为已发表论文数量加一。
+- `style.css` 控制网页与打印排版，`site.js` 根据网址的 `lang` 参数显示英文。
 
 ## GitHub Pages
 
-将本目录内容提交至 `ZHN202/zhn202.github.io` 的 `main` 分支。在 **Settings → Pages** 选择 **Deploy from a branch → main → /(root)**。保留根目录的 `.nojekyll` 文件。发布后可以通过 [英文主页](https://zhn202.github.io/) 或 [中文主页](https://zhn202.github.io/?lang=zh) 访问。
+仓库 `ZHN202/zhn202.github.io` 直接发布 `main` 分支根目录。提交并推送修改即可更新网站。
 
-## 配图来源
+## 字体
 
-头像来自 [CVNext Lab](https://cvnext.github.io/)。研究配图为下列论文图中的局部或组合。
-
-- [LightFuse](https://arxiv.org/abs/2608.29269)，图 1。
-- [ManiSplat](https://www.ijcai.org/proceedings/2026/133)，图 3。
-- [IGFuse](https://arxiv.org/abs/2508.13153)，AAAI 会议版图 1。
-- [Hand3R](https://arxiv.org/abs/2602.03200)，图 1。
-- [RecurGS](https://arxiv.org/abs/2512.18386)，图 1。
+正文使用未修改的 [Latin Modern Roman 字体](https://ctan.org/tex-archive/fonts/lm)，遵循仓库所附的 [GUST Font License](assets/GUST-FONT-LICENSE.txt)。中文使用系统宋体或可用的衬线字体。
